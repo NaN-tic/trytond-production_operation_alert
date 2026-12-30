@@ -175,3 +175,43 @@ msgstr "Després"
 msgctxt "help:production.operation.alert,offset_minutes:"
 msgid "Minutes before or after the configured time to trigger the alert."
 msgstr "Minuts abans o després del temps configurat per activar l’alerta."
+
+msgctxt "field:production.operation.alert-line,alert:"
+msgid "Alert"
+msgstr "Alerta"
+
+msgctxt "field:production.operation.alert-line,line:"
+msgid "Line"
+msgstr "Línia"
+
+msgctxt "field:production.operation.alert-product.product,alert:"
+msgid "Alert"
+msgstr "Alerta"
+
+msgctxt "field:production.operation.alert-product.product,product:"
+msgid "Product"
+msgstr "Producte"
+
+msgctxt "field:production.operation.alert-work.center,alert:"
+msgid "Alert"
+msgstr "Alerta"
+
+msgctxt "field:production.operation.alert-work.center,work_center:"
+msgid "Work Center"
+msgstr "Centre de treball"
+
+msgctxt "model:production.operation.alert,string:"
+msgid "Production Operation Alert"
+msgstr "Alerta d'operació"
+
+msgctxt "model:production.operation.alert-line,string:"
+msgid "Production Operation Alert - Line"
+msgstr "Alerta d'operació de producció - Línia"
+
+msgctxt "model:production.operation.alert-product.product,string:"
+msgid "Production Operation Alert - Product"
+msgstr "Alerta d'operació de producció - Producte"
+
+msgctxt "model:production.operation.alert-work.center,string:"
+msgid "Production Operation Alert - Work Center"
+msgstr "Alerta d'operació de producció - Centre de treball"
